@@ -5388,7 +5388,7 @@
           "extraction_model": {
             "type": "string",
             "default": "auto",
-            "description": "指定知识抽取模型名称 (对应 model_config.toml 中的 name)"
+            "description": "指定知识抽取模型名称 (对应 model_config.toml ��的 name)"
           }
         },
         "summarization": {
@@ -6800,7 +6800,7 @@
           {
             "type": "command",
             "name": "MaiHoYo_help",
-            "description": "显示插件帮助信��"
+            "description": "显示插件帮助信息"
           },
           {
             "type": "action",
@@ -7324,7 +7324,7 @@
     "id": "maibot-team.snowluma-adapter",
     "manifest": {
       "manifest_version": 2,
-      "version": "1.3.3",
+      "version": "1.3.5",
       "name": "OneBot 适配器",
       "description": "QQ OneBot v11 适配器，支持通用标准模式和特殊适配",
       "author": {
@@ -7347,7 +7347,7 @@
       },
       "host_application": {
         "min_version": "1.4.4",
-        "max_version": "1.4.99"
+        "max_version": "1.5.99"
       },
       "sdk": {
         "min_version": "2.19.0",
@@ -7523,7 +7523,7 @@
       "manifest_version": 2,
       "id": "CSSQY.RunTime_Tracker_Plugin",
       "name": "Run Time Tracker Plugin",
-      "version": "1.2.2",
+      "version": "1.2.3",
       "description": "一个对接时间跟踪应用程序的插件，用于麦麦监控您的设备使用时间。",
       "author": {
         "name": "CSSQY",
@@ -7536,7 +7536,7 @@
       "changelog": "CHANGELOG.md",
       "host_application": {
         "min_version": "1.3.0",
-        "max_version": "1.4.99"
+        "max_version": "1.5.99"
       },
       "sdk": {
         "min_version": "2.9.0",
@@ -9309,9 +9309,9 @@
     "manifest": {
       "manifest_version": 2,
       "id": "davidblackcn.maibot-api-balance-plugin",
-      "version": "1.2.0",
+      "version": "2.0.0",
       "name": "API 余额查询",
-      "description": "一键查询众多API平台账号余额",
+      "description": "管理员私聊查询余额、站点配额与套餐余量。",
       "author": {
         "name": "DavidBlackCN",
         "url": "https://github.com/DavidBlackCN"
@@ -9324,41 +9324,34 @@
         "issues": "https://github.com/DavidBlackCN/maibot-api-balance-plugin/issues"
       },
       "host_application": {
-        "min_version": "1.0.0",
-        "max_version": "2.99.99"
+        "min_version": "1.4.11",
+        "max_version": "1.5.0"
       },
       "sdk": {
-        "min_version": "2.0.0",
-        "max_version": "2.99.99"
+        "min_version": "2.24.0",
+        "max_version": "2.24.0"
       },
       "capabilities": [
         "send.text",
         "send.image",
-        "send.forward",
-        "chat",
-        "chat.get_stream_by_group_id",
-        "render.html2png",
-        "component.reload_plugin"
+        "chat.get_all_streams",
+        "api.call",
+        "render.html2png"
       ],
       "dependencies": [
         {
           "type": "python_package",
-          "name": "tomli",
-          "version_spec": ">=2.0.0"
-        },
-        {
-          "type": "python_package",
-          "name": "tomli_w",
-          "version_spec": ">=1.0.0"
+          "name": "httpx",
+          "version_spec": ">=0.27.0"
         }
       ],
       "i18n": {
         "default_locale": "zh-CN",
-        "locales_path": "_locales",
         "supported_locales": [
           "zh-CN"
         ]
-      }
+      },
+      "plugin_type": "extension"
     }
   },
   {
