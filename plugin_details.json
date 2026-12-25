@@ -5388,7 +5388,7 @@
           "extraction_model": {
             "type": "string",
             "default": "auto",
-            "description": "指定知识抽取模型名称 (对应 model_config.toml ��的 name)"
+            "description": "指定知识抽取模型名称 (对应 model_config.toml 中的 name)"
           }
         },
         "summarization": {
@@ -9309,9 +9309,9 @@
     "manifest": {
       "manifest_version": 2,
       "id": "davidblackcn.maibot-api-balance-plugin",
-      "version": "2.0.0",
+      "version": "2.3.0",
       "name": "API 余额查询",
-      "description": "管理员私聊查询余额、站点配额与套餐余量。",
+      "description": "按私聊和群聊名单查询余额、站点配额与套餐余量。",
       "author": {
         "name": "DavidBlackCN",
         "url": "https://github.com/DavidBlackCN"
